@@ -1,0 +1,13 @@
+# Abaikan PDF mentah ukuran besar & folder library renv
+raw_pdf/
+renv/library/
+renv/local/
+renv/staging/
+
+# File sementara R & IDE
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.DS_Store
+Thumbs.db
