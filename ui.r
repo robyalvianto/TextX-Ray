@@ -1,5 +1,5 @@
 ui <-page_fluid(
-  title = "TextX-Ray — Pemindai Beban Kognitif & Pembaca Inklusif AI",
+  title = "TextX-Ray - Pemindai Beban Kognitif dan Pembaca Inklusif AI",
   theme = bs_theme(
     version = 5,
     bg = "#F8FAFC",
@@ -77,8 +77,7 @@ ui <-page_fluid(
               class = "mb-4",
               tags$button(
                 type = "button",
-                class = "btn-hero-primary go-studio",
-                "Mulai Pindai Sekarang ", icon("arrow-right")
+                class = "btn-hero-primary go-studio", "Mulai Pindai Sekarang "
               )
             ),
             div(
@@ -167,7 +166,7 @@ ui <-page_fluid(
             div(class = "d-flex align-items-center justify-content-center justify-content-md-start gap-3",
                 div(class = "feature-icon mb-0", style = "background: #ECFDF5; color: #10B981;", icon("camera")),
                 div(
-                  tags$h6(class = "fw-bold text-dark mb-1", "Input Multi-Format"),
+                  tags$h6(class = "fw-bold text-dark mb-1", "Input Multi Format"),
                   tags$small(class = "text-muted", "Analisis langsung dari teks tempel, dokumen PDF, maupun foto buku.")
                 ))
           ),
@@ -177,7 +176,7 @@ ui <-page_fluid(
                 div(class = "feature-icon mb-0", style = "background: #FEF3C7; color: #D97706;", icon("universal-access")),
                 div(
                   tags$h6(class = "fw-bold text-dark mb-1", "Desain Inklusif"),
-                  tags$small(class = "text-muted", "Dilengkapi mode disleksia, penggaris fokus baca, dan pembaca suara.")
+                  tags$small(class = "text-muted", "Dilengkapi mode disleksia, penggaris fokus baca, dan mode pembaca suara.")
                 ))
           )
         )
@@ -202,7 +201,7 @@ ui <-page_fluid(
               class = "feature-card",
               div(class = "feature-icon", style = "background: #EEF2FF; color: #4F46E5;", icon("microscope")),
               h5(class = "fw-bold text-dark mb-2", "X-Ray Beban Kognitif"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Model Random Forest mengklasifikasikan setiap kalimat ke tingkat Rendah, Sedang, atau Tinggi lengkap dengan skor berskala 0–100.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Kalimat di kategorikan ke tingkat Rendah, Sedang, atau Tinggi lengkap dengan skor rumit berskala 0–100.")
             )
           ),
           div(
@@ -211,7 +210,7 @@ ui <-page_fluid(
               class = "feature-card",
               div(class = "feature-icon", style = "background: #FFF1F2; color: #F43F5E;", icon("eye")),
               h5(class = "fw-bold text-dark mb-2", "Mode Ramah Disleksia"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Mengubah latar baca menjadi warna krem hangat anti silau, memperlebar spasi antar-huruf, serta menyediakan reading ruler untuk memandu saat membaca.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Mengubah latar baca menjadi warna krem hangat anti silau, memperlebar spasi antar-huruf, serta fitur penggaris baca untuk memandu saat sedang membaca.")
             )
           ),
           div(
@@ -242,8 +241,8 @@ ui <-page_fluid(
         style = "scroll-margin-top: 90px;",
         div(
           class = "section-header",
-          div(class = "section-eyebrow", "Cara Penggunaan"),
-          h2(class = "section-title", "Analisis Materi dalam Tiga Langkah Sederhana")
+          div(class = "section-eyebrow", "Cara Menggunakan"),
+          h2(class = "section-title", "Analisis Teks dalam Tiga Langkah Sederhana")
         ),
         div(
           class = "row g-4",
@@ -270,7 +269,7 @@ ui <-page_fluid(
             div(
               class = "step-card",
               div(class = "step-badge-num", "03"),
-              h5(class = "fw-bold text-dark mb-2", "Lihat & Baca Nyaman"),
+              h5(class = "fw-bold text-dark mb-2", "Lihat dan Baca dengan Nyaman"),
               p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Klik kalimat berwarna merah untuk melihat penyebab kerumitannya atau aktifkan mode baca inklusif.")
             )
           )
@@ -382,7 +381,6 @@ ui <-page_fluid(
           actionButton(
             "btn_analyze",
             "Pindai Beban Kognitif",
-            icon = icon("wand-magic-sparkles"),
             class = "btn-scan-hero"
           )
         )
@@ -447,7 +445,7 @@ ui <-page_fluid(
                   span(class = "badge rounded-pill px-3 py-2 sent-sedang text-dark fw-semibold", "Beban Sedang"),
                   span(class = "badge rounded-pill px-3 py-2 sent-tinggi text-dark fw-semibold", "Beban Tinggi")
                 ),
-                tags$small(class = "text-muted", icon("hand-pointer"), " Klik kalimat untuk melihat detail")
+                tags$small(class = "text-muted", icon("hand-pointer"), " Klik pada kalimat untuk melihat detail")
               ),
               uiOutput("highlighted_reader_ui")
             ),
@@ -475,7 +473,7 @@ ui <-page_fluid(
                 icon = icon("chart-column"),
                 div(
                   class = "pt-3",
-                  p(class = "text-muted mb-3", style = "font-size: 0.9rem;", "Visualisasi fluktuasi skor beban kognitif dari awal hingga akhir bacaan. Klik batang mana pun untuk membedah kalimatnya."),
+                  p(class = "text-muted mb-3", style = "font-size: 0.9rem;", "Visualisasi skor beban kognitif dari awal hingga akhir bacaan. Klik batang mana pun untuk membedah kalimatnya."),
                   uiOutput("cognitive_flow_ui")
                 )
               ),
@@ -485,7 +483,7 @@ ui <-page_fluid(
                 icon = icon("diagram-project"),
                 div(
                   class = "pt-3",
-                  p(class = "text-muted mb-2", style = "font-size: 0.9rem;", "Simpul besar menunjukkan istilah kunci paling dominan; garis menghubungkan konsep yang muncul dalam konteks berdekatan."),
+                  p(class = "text-muted mb-2", style = "font-size: 0.9rem;", "Simpul besar menunjukkan istilah kunci paling dominan. Garis menghubungkan konsep yang muncul dalam konteks berdekatan. Simpul dapat dipindahkan untuk melihat lebih jelas"),
                   visNetworkOutput("concept_net", height = "460px")
                 )
               ),

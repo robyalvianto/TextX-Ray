@@ -202,8 +202,9 @@ server <- function(input, output, session) {
       div(
         div(
           class = "inspector-header-row",
-          tags$span(class = "fw-bold text-dark", paste0("Bedah Kalimat #", cur_idx)),
-          tags$span(class = "inspector-cat-badge", style = badge_style, paste0(kelas, " • ", row$cognitive_score))
+          tags$span(class = "fw-bold text-dark", paste0("Bedah Kalimat ke-
+          ", cur_idx)),
+          tags$span(class = "inspector-cat-badge", style = badge_style, paste(kelas, ' - ', row$cognitive_score))
         ),
         
         p(
@@ -272,20 +273,20 @@ server <- function(input, output, session) {
         "Rendah" = "#10B981",
         "Sedang" = "#F59E0B",
         "Tinggi" = "#F43F5E",
-        "#6366F1"
+        "#51bcff"
       )
       bar_height <- max(16, round((score / 100) * 110))
       
       div(
         class = "flow-bar-item",
         `data-idx` = i,
-        title = paste0("Kalimat #", i, " (", kelas, " - ", score, "/100)"),
+        title = paste0("Kalimat ke-", i, " (", kelas, " - ", score, "/100)"),
         tags$small(style = "font-size: 0.74rem; font-weight: 700; color: #475569; margin-bottom: 5px;", round(score)),
         div(
           class = "flow-bar-col",
           style = paste0("height:", bar_height, "px; background:", bar_color, ";")
         ),
-        tags$small(style = "font-size: 0.74rem; color: #64748B; margin-top: 6px;", paste0("#", i))
+        tags$small(style = "font-size: 0.74rem; color: #64748B; margin-top: 6px;", paste0("ke-", i))
       )
     })
     

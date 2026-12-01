@@ -1,7 +1,7 @@
 :root {
-  --brand-primary: #4f46e5;
-  --brand-secondary: #7c3aed;
-  --brand-gradient: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  --brand-primary: #007bc2;
+  --brand-secondary: #9ac9e5;
+  --brand-gradient: #44a2d8;
   --surface-bg: #f8fafc;
   --surface-card: #ffffff;
   --border-subtle: rgba(226, 232, 240, 0.92);
@@ -40,14 +40,11 @@ html {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(79, 70, 229, 0.65);
+  background: rgba(229, 70, 70, 0.65);
 }
 
 body {
   background-color: var(--surface-bg) !important;
-  background-image:
-    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(79, 70, 229, 0.13), transparent),
-    radial-gradient(ellipse 50% 35% at 90% 15%, rgba(124, 58, 237, 0.08), transparent);
   color: var(--text-body);
   font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   margin: 0;
@@ -156,14 +153,14 @@ body {
   padding: 9px 20px;
   border-radius: 99px;
   border: none;
-  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.28);
+  box-shadow: 0 6px 16px rgba(66, 66, 68, 0.28);
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .btn-nav-cta:hover {
   transform: translateY(-1px);
-  box-shadow: 0 10px 22px rgba(79, 70, 229, 0.38);
+  box-shadow: 0 10px 22px rgba(55, 54, 56, 0.38);
 }
 
 /*landing page sections*/
@@ -216,14 +213,14 @@ body {
   padding: 14px 30px;
   border-radius: 14px;
   border: none;
-  box-shadow: 0 12px 26px -6px rgba(79, 70, 229, 0.45);
+  box-shadow: 0 12px 26px -6px rgba(100, 100, 110, 0.45);
   cursor: pointer;
   transition: all 0.22s ease;
 }
 
 .btn-hero-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 32px -6px rgba(79, 70, 229, 0.55);
+  box-shadow: 0 16px 32px -6px rgba(66, 66, 70, 0.55);
 }
 
 .hero-mockup-window {
@@ -360,7 +357,7 @@ body {
   text-align: center;
   color: #ffffff;
   margin-top: 64px;
-  box-shadow: 0 24px 50px -12px rgba(79, 70, 229, 0.42);
+  box-shadow: 0 24px 50px -12px rgba(66, 66, 70, 0.42);
 }
 
 .btn-cta-white {
@@ -371,7 +368,7 @@ body {
   padding: 14px 30px;
   border-radius: 14px;
   border: none;
-  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+  box-shadow: 0 10px 25px rgba(66, 67, 70, 0.15);
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -477,7 +474,7 @@ body {
 .studio-body textarea.form-control:focus {
   background: #ffffff !important;
   border-color: var(--brand-primary) !important;
-  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.10) !important;
+  box-shadow: 0 0 0 4px rgba(222, 52, 0, 0.1) !important;
 }
 
 /* upload zone rata tengah */
@@ -512,13 +509,13 @@ body {
   font-size: 0.95rem !important;
   padding: 12px 34px !important;
   border-radius: 12px !important;
-  box-shadow: 0 8px 20px -4px rgba(79, 70, 229, 0.45);
+  box-shadow: 0 8px 20px -4px rgba(87, 87, 87, 0.45);
   transition: all 0.2s ease;
 }
 
 .btn-scan-hero:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 24px -4px rgba(79, 70, 229, 0.55);
+  box-shadow: 0 12px 24px -4px rgba(110, 110, 110, 0.55);
 }
 
 /*4 kartu rata tengah*/
@@ -921,6 +918,75 @@ body {
   margin-top: 56px;
   border-top: 1px solid var(--border-subtle);
   background: rgba(255, 255, 255, 0.6);
+}
+
+/* warna batang slider aktif, lingkaran geser, dan badge angka */
+.toolbar-slider-slot .irs--shiny .irs-bar {
+  background: #6dc9ff !important;
+}
+
+.toolbar-slider-slot .irs--shiny .irs-line {
+  background: #e2e8f0 !important;
+  border: none !important;
+}
+
+.toolbar-slider-slot .irs--shiny .irs-handle {
+  background-color: #ffffff !important;
+  border: 3px solid #6dc9ff !important;
+  box-shadow: 0 2px 6px rgba(82, 82, 85, 0.35) !important;
+  cursor: pointer;
+}
+
+.toolbar-slider-slot .irs--shiny .irs-single {
+  background-color: #6dc9ff !important;
+  color: #ffffff !important;
+}
+
+/* Warna tombol "Dengarkan Semua" */
+#btn_tts_play {
+  background: #37b6ff !important;
+  border: none !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(82, 81, 85, 0.28);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+#btn_tts_play:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(94, 93, 95, 0.4);
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   KUSTOMISASI WARNA TOGGLE SWITCH (DISLEKSIA & FOKUS BACA)
+   ========================================================= */
+.toolbar-slot {
+  --switch-color: #4da6ff; /* Ubah kode warna ini sesuai keinginan */
+}
+
+/* Warna kapsul toggle saat AKTIF (nyala) */
+.toolbar-slot .form-switch .form-check-input:checked {
+  background-color: var(--switch-color) !important;
+  border-color: var(--switch-color) !important;
+}
+
+/* Warna efek cahaya (glow) saat toggle diklik */
+.toolbar-slot .form-switch .form-check-input:focus {
+  border-color: var(--switch-color) !important;
+  box-shadow: 0 0 0 0.2rem rgba(77, 166, 255, 0.25) !important;
+}
+
+/* Warna kapsul toggle saat NONAKTIF (mati) */
+.toolbar-slot .form-switch .form-check-input {
+  background-color: #cbd5e1;
+  border-color: #cbd5e1;
+  cursor: pointer;
+}
+
+/* Warna teks label di sebelah toggle */
+.toolbar-slot .form-check-label {
+  color: #1e293b;
+  cursor: pointer;
 }
 
 /*media query*/
