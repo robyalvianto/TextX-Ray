@@ -62,7 +62,7 @@ ui <-page_fluid(
           
           div(
             class = "col-lg-6 reveal-on-scroll",
-            div(class = "hero-pill-badge", icon("wand-magic-sparkles"), "Platform AI Keterbacaan Teks Bahasa Indonesia"),
+            div(class = "hero-pill-badge", "Platform AI Keterbacaan Teks Bahasa Indonesia"),
             h1(
               class = "landing-headline",
               "Pindai Beban Kognitif Bacaan, ",
@@ -71,7 +71,7 @@ ui <-page_fluid(
             ),
             p(
               class = "landing-lead",
-              "TextX-Ray membantu guru, penulis, dan pelajar mendeteksi kalimat yang terlalu padat secara sintaksis, memetakan konsep inti materi, serta menyajikannya dalam mode baca ramah disleksia."
+              "TextX-Ray membantu guru, penulis, dan pelajar untuk mendeteksi kalimat yang terlalu padat secara sintaksis, memetakan konsep inti materi, serta menyajikannya dalam mode baca ramah disleksia."
             ),
             div(
               class = "mb-4",
@@ -84,9 +84,10 @@ ui <-page_fluid(
             div(
               class = "d-flex flex-wrap gap-4 text-muted",
               style = "font-size: 0.84rem; font-weight: 600;",
-              tags$span(icon("circle-check", class = "text-success me-1"), "Gratis & Tanpa Login"),
-              tags$span(icon("circle-check", class = "text-success me-1"), "Mendukung PDF & Foto OCR"),
-              tags$span(icon("circle-check", class = "text-success me-1"), "Ramah Disleksia & Suara")
+              tags$span(icon("circle-check", class = "text-success me-1"), "Gratis dan Tanpa Login"),
+              tags$span(icon("circle-check", class = "text-success me-1"), "Mendukung Upload File"),
+              tags$span(icon("circle-check", class = "text-success me-1"), "Ramah Disleksia dan Suara"),
+              tags$span(icon("circle-check", class = "text-success me-1"), "Aman, File Unggahan Tidak Tersimpan")
             )
           ),
           
@@ -201,7 +202,7 @@ ui <-page_fluid(
               class = "feature-card",
               div(class = "feature-icon", style = "background: #EEF2FF; color: #4F46E5;", icon("microscope")),
               h5(class = "fw-bold text-dark mb-2", "X-Ray Beban Kognitif"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Model Random Forest mengklasifikasikan setiap kalimat ke tingkat Rendah, Sedang, atau Tinggi lengkap dengan skor 0–100.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Model Random Forest mengklasifikasikan setiap kalimat ke tingkat Rendah, Sedang, atau Tinggi lengkap dengan skor berskala 0–100.")
             )
           ),
           div(
@@ -210,7 +211,7 @@ ui <-page_fluid(
               class = "feature-card",
               div(class = "feature-icon", style = "background: #FFF1F2; color: #F43F5E;", icon("eye")),
               h5(class = "fw-bold text-dark mb-2", "Mode Ramah Disleksia"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Mengubah latar menjadi krem hangat anti-silau, memperlebar spasi antar-huruf, serta menyediakan Reading Ruler pengikut kursor.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Mengubah latar baca menjadi warna krem hangat anti silau, memperlebar spasi antar-huruf, serta menyediakan reading ruler untuk memandu saat membaca.")
             )
           ),
           div(
@@ -219,7 +220,7 @@ ui <-page_fluid(
               class = "feature-card",
               div(class = "feature-icon", style = "background: #ECFDF5; color: #10B981;", icon("diagram-project")),
               h5(class = "fw-bold text-dark mb-2", "Peta Konsep TF-IDF"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Mengekstrak istilah inti pelajaran secara otomatis dan membentuk jaringan hubungan antar-konsep yang interaktif.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Mengekstrak istilah inti kalimat secara otomatis dan membentuk jaringan hubungan antar-konsep yang interaktif.")
             )
           ),
           div(
@@ -228,7 +229,7 @@ ui <-page_fluid(
               class = "feature-card",
               div(class = "feature-icon", style = "background: #FEF3C7; color: #D97706;", icon("file-pdf")),
               h5(class = "fw-bold text-dark mb-2", "OCR Buku & Pembaca Suara"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Pindai halaman buku cetak lewat foto OCR Tesseract dan dengarkan narasi bacaan dengan Text-to-Speech Bahasa Indonesia.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Pindai halaman buku cetak melalui foto gambar dan dengarkan narasi bacaan dengan mode text-to-speech berbahasa Indonesia.")
             )
           )
         )
@@ -241,7 +242,7 @@ ui <-page_fluid(
         style = "scroll-margin-top: 90px;",
         div(
           class = "section-header",
-          div(class = "section-eyebrow", "Alur Penggunaan"),
+          div(class = "section-eyebrow", "Cara Penggunaan"),
           h2(class = "section-title", "Analisis Materi dalam Tiga Langkah Sederhana")
         ),
         div(
@@ -252,7 +253,7 @@ ui <-page_fluid(
               class = "step-card",
               div(class = "step-badge-num", "01"),
               h5(class = "fw-bold text-dark mb-2", "Masukkan Sumber Bacaan"),
-              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Tempel paragraf soal, unggah file modul PDF, atau pilih foto halaman buku LKS yang ingin diuji.")
+              p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Tempel paragraf soal, unggah file modul PDF, atau pilih foto halaman buku Lembar Kerja Siswa (LKS) yang ingin diuji.")
             )
           ),
           div(
@@ -260,7 +261,7 @@ ui <-page_fluid(
             div(
               class = "step-card",
               div(class = "step-badge-num", "02"),
-              h5(class = "fw-bold text-dark mb-2", "Pemindaian Sintaksis & AI"),
+              h5(class = "fw-bold text-dark mb-2", "Pemindaian Sintaksis dan AI"),
               p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Sistem memecah kalimat, menghitung imbuhan kompleks, konstruksi pasif, serta memetakan bobot kata kunci.")
             )
           ),
@@ -269,7 +270,7 @@ ui <-page_fluid(
             div(
               class = "step-card",
               div(class = "step-badge-num", "03"),
-              h5(class = "fw-bold text-dark mb-2", "Bedah & Baca Nyaman"),
+              h5(class = "fw-bold text-dark mb-2", "Lihat & Baca Nyaman"),
               p(class = "text-muted mb-0", style = "font-size: 0.9rem; line-height: 1.65;", "Klik kalimat berwarna merah untuk melihat penyebab kerumitannya atau aktifkan mode baca inklusif.")
             )
           )
@@ -511,8 +512,8 @@ ui <-page_fluid(
     class = "web-footer",
     div(
       class = "web-container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2",
-      tags$span(class = "fw-semibold text-dark", "TextX-Ray • Pemindai Beban Kognitif & Aksesibilitas Literasi"),
-      tags$span("Dikembangkan dengan R Shiny, Random Forest NLP & Tesseract OCR")
+      tags$span(class = "fw-semibold text-dark", "TextX-Ray"),
+      tags$span("Pemindai Beban Kognitif & Aksesibilitas Literasi Berbasis AI")
     )
   )
 )
